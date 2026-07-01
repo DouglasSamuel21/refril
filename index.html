@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>refri</title>
+</head>
+
+<body>
+    <section class="container">
+        <div class="text">
+            <img id="logo" src="https://logospng.org/download/fanta/logo-fanta-4096.png"
+                class="logo">
+            <h1 id="titulo">Fanta Laranja</h1>
+            <p id="descricao">É um refrigerante borbulhante e refrescante, conhecido pelo seu sabor cítrico</p>
+            <a href="#" class="btn" id="botao">Comprar Agora</a>
+        </div>
+
+        <div class="imagem">
+            <img src="./img/latadefanta.png" id="lataPrincipal">
+        </div>
+    </section>
+
+    <div class="sabores">
+        <img src="./img/latadefanta.png" onclick='troca("fanta")'>
+        <img src="./img/latadecoca.png" onclick='troca("coca")'>
+        <img class="guarana" src="./img/latadeguarana.png" onclick='troca("guarana")'>
+    </div>
+
+
+</body>
+<script src="./scripts.js"></script>
+</html>
